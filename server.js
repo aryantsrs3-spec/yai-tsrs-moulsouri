@@ -1,5 +1,7 @@
 const http=require('http'),fs=require('fs'),path=require('path'),cp=require('child_process');
 const publicDir=__dirname;
+// Read local configuration if present. Never serve or commit the file.
+try{for(let line of fs.readFileSync(path.join(__dirname,'.env'),'utf8').split(/\r?\n/)){let m=line.match(/^([A-Z][A-Z0-9_]*)=(.*)$/);if(m&&process.env[m[1]]===undefined)process.env[m[1]]=m[2].trim().replace(/^(['"])(.*)\1$/,'$2')}}catch{}
 const news=require('./news-api'),assistant=require('./assistant-api');
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.ico':'image/x-icon'};
 const server=http.createServer((req,res)=>{

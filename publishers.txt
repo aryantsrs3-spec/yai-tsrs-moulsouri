@@ -454,3 +454,9 @@ SPORT|Formula 1|formula1.com
 SPORT|Autosport|autosport.com
 SPORT|Olympics|olympics.com
 SPORT|Tennis.com|tennis.com
+
+US|NewsNation|newsnationnow.com
+
+US|Newsmax|newsmax.com
+
+US|The Daily Caller|dailycaller.com

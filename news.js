@@ -7,6 +7,7 @@ const urlSafe=v=>{try{const u=new URL(String(v||''));return /^https?:$/.test(u.p
 function hostname(v){try{return new URL(v).hostname.replace(/^www\./,'').toLowerCase()}catch{return ''}}
 function matchPublisher(domain,name=''){
  domain=String(domain||'').replace(/^www\./,'').toLowerCase();
+ if(domain==='abcnews.go.com')domain='abcnews.com';
  let p=domainMap.get(domain);
  if(!p&&domain){let matches=C.publishers.filter(x=>domain.endsWith('.'+x.domain)||x.domain.endsWith('.'+domain)).sort((a,b)=>b.domain.length-a.domain.length);p=matches[0]}
  if(!p&&name){const normalized=name.toLowerCase().replace(/[^a-z0-9]/g,'');p=C.publishers.find(x=>x.name.toLowerCase().replace(/[^a-z0-9]/g,'')===normalized)}
@@ -23,7 +24,7 @@ function article(v){
  const p=matchPublisher(domain,v.publisher);
  let title=text(v.title),publisher=p?.name||text(v.publisher)||domain||'Unknown source';
  if(title.endsWith(' - '+publisher))title=title.slice(0,-publisher.length-3);
- const summary=text(v.summary||'').slice(0,400);
+ const summary=text(v.summary||'').slice(0,420);
  const byline=text(v.byline||'');
  let origin=String(v.origin||'');
  if(!origin&&(/\bReuters\b/i.test(byline)||domain==='reuters.com'))origin='Reuters';
@@ -53,8 +54,13 @@ function parseRSS(xml,desc){
    if(publisher&&title.toLowerCase().endsWith((' - '+publisher).toLowerCase()))title=title.slice(0,-publisher.length-3)
    if(!publisher){let parts=title.split(' - ');if(parts.length>1&&desc.connector==='Google News RSS'){publisher=parts.pop();title=parts.join(' - ')}}
   }
+  // Prefer declared image media, never audio/video enclosures. Use an image in
+  // the feed's own excerpt as a fallback; do not scrape arbitrary article URLs.
+  const imgTags=[...s.matchAll(/<(?:media:thumbnail|media:content|enclosure|media:image|itunes:image|news:image)\b[^>]*>/gi)].map(x=>x[0]);
   let image='';
-  let media=s.match(/<(?:media:thumbnail|media:content|enclosure)\b[^>]*>/i)?.[0];if(media){let test=attr(media,'url');if(!/\.(?:mp3|mp4|m4a|ogg)(?:\?|$)/i.test(test))image=test}
+  for(const m of imgTags){const u=attr(m,'url')||attr(m,'href');const type=attr(m,'type');const medium=attr(m,'medium');if(!u||/^(audio|video)\//i.test(type)||/^(audio|video)$/i.test(medium)||/\.(?:mp3|mp4|m4a|ogg|webm|wav)(?:[?#]|$)/i.test(u))continue;image=u;break}
+  if(!image){const descHTML=decode(tag(s,'description')||tag(s,'summary')||tag(s,'content:encoded'));const img=descHTML.match(/<img\b[^>]*>/i)?.[0]||'';image=attr(img,'data-src')||attr(img,'src')||text(tag(s,'image'))||text(tag(s,'Image'))}
+  if(image)try{image=urlSafe(new URL(image,url).href)}catch{image=''}
   const byline=text(tag(s,'dc:creator')||tag(s,'author')||tag(s,'creator'));
   let summary=desc.connector==='Google News RSS'?'':tag(s,'description')||tag(s,'summary');
   return article({title,url,publisher,domain,date:text(tag(s,'pubDate')||tag(s,'published')||tag(s,'updated')||tag(s,'dc:date')),summary,image,byline,category:desc.category,region:desc.region,connector:desc.connector||'Direct RSS'})
@@ -88,7 +94,7 @@ async function fetchTask(task){
    out=out.filter(a=>a.title&&a.url);
    let result={id:task.id,name:task.name,connector:task.connector,state:'live',count:out.length,articles:out};
    if(cache.size>MAX_CACHE){for(let k of cache.keys()){cache.delete(k);if(cache.size<MAX_CACHE-150)break}}
-   cache.set(task.url,{until:Date.now()+180000,result});return result
+   cache.set(task.url,{until:Date.now()+150000,result});return result
   }catch(e){return {id:task.id,name:task.name,connector:task.connector,state:'error',message:/HTTP \d+/.test(e.message)?e.message:e.name==='TimeoutError'?'Timed out':'Unavailable / invalid response',count:0,articles:[]}}
  })();
  inflight.set(task.url,work);try{return await work}finally{inflight.delete(task.url)}

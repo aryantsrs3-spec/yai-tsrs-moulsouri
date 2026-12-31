@@ -14,6 +14,19 @@ bias={
 'washingtonexaminer.com':('Lean Right','washington-examiner-media-bias'),
 'reason.com':('Center','reason-media-bias'),'huffpost.com':('Left','huffpost-media-bias')
 }
+# Additional written-news ratings checked against the individual source pages.
+bias.update({
+ 'axios.com':('Lean Left','axios-media-bias'), 'politico.com':('Lean Left','politico-media-bias'),
+ 'newsweek.com':('Center','newsweek-media-bias'), 'thehill.com':('Center','hill-media-bias'),
+ 'npr.org':('Lean Left','npr-media-bias'), 'nbcnews.com':('Lean Left','nbc-news-media-bias'),
+ 'thefederalist.com':('Right','federalist'), 'newsmax.com':('Lean Right','newsmax'),
+ 'bloomberg.com':('Center','bloomberg-media-bias'), 'foxbusiness.com':('Lean Right','fox-business-media-bias'),
+ 'abcnews.com':('Lean Left','abc-news-media-bias'), 'cbsnews.com':('Lean Left','cbs-news-online-media-bias'),
+ 'newsnationnow.com':('Center','newsnation-media-bias'), 'dailycaller.com':('Lean Right','daily-caller-media-bias'),
+ 'thedispatch.com':('Lean Right','dispatch-media-bias'), 'csmonitor.com':('Center','christian-science-monitor'),
+ 'cnbc.com':('Lean Left','cnbc'), 'forbes.com':('Center','forbes')
+})
+
 for row in rows:
  if row['domain'] in bias:
   label,slug=bias[row['domain']];row.update(bias=label,biasUrl='https://www.allsides.com/news-source/'+slug)

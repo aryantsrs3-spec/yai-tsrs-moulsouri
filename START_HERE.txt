@@ -1,9 +1,6 @@
-PARALLAX NEWS
+PARALLAX NEWS — LIVE COVERAGE EDITION
 
-Extract everything first.
-Windows: double-click START_WINDOWS.bat.
-Mac: double-click START_MAC.command or run bash START_MAC.command.
-Linux: bash START_LINUX.sh.
-Requires Node.js 18+ for full live news, no npm install or keys.
-Quick limited preview: OPEN_PARALLAX.html.
-Read README.md for AI and full functionality.
+All files are at the root. Extract them together.
+Windows: START_WINDOWS.bat. Mac: START_MAC.command (or bash START_MAC.command). Linux: bash START_LINUX.sh.
+Node.js 18+ required for full news network; no npm install.
+Live news is keyless. For Gemini, configure GEMINI_API_KEY privately in .env or on your host. Never commit .env. Read README.md.
