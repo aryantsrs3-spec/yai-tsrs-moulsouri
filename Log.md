@@ -1,3 +1,2 @@
-#YAI NEXORA PROGRESS LOG#                                                                   
-DAY 1(31/12/26): IDEATED AND SET UP GIT REPO: SETELED ON AN IDEA: XYZ.
-    ALSO SET UP MANY AI TOOLS LIKE CHATGPT AND CLAUDE TO ESTABLISH THE BASE OF OUR PROJECT. USED AI TO UNDERSTAND PROBLEM   STATEMENT.
+#YAI NEXORA PROGRESS LOG#
+Day 1 (31/12/26): Ideated and set up the Git repository. Settled on an idea: AI News Verifier. Configured AI tools (including ChatGPT and Claude) to establish the project base and used them to break down and understand the problem statement.
