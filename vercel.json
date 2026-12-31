@@ -1,0 +1,64 @@
+{
+  "builds": [
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "OPEN_PARALLAX.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "styles.css",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "app.js",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "catalog.js",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "cluster.js",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "snapshot.js",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "news-api.js",
+      "use": "@vercel/node",
+      "config": {
+        "maxDuration": 30
+      }
+    },
+    {
+      "src": "assistant-api.js",
+      "use": "@vercel/node",
+      "config": {
+        "maxDuration": 30
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/news",
+      "dest": "/news-api.js"
+    },
+    {
+      "src": "/api/assistant",
+      "dest": "/assistant-api.js"
+    },
+    {
+      "src": "/",
+      "dest": "/index.html"
+    },
+    {
+      "src": "/([^/]+)",
+      "dest": "/$1"
+    }
+  ]
+}

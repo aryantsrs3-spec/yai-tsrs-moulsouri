@@ -1,0 +1,9 @@
+PARALLAX NEWS
+
+Extract everything first.
+Windows: double-click START_WINDOWS.bat.
+Mac: double-click START_MAC.command or run bash START_MAC.command.
+Linux: bash START_LINUX.sh.
+Requires Node.js 18+ for full live news, no npm install or keys.
+Quick limited preview: OPEN_PARALLAX.html.
+Read README.md for AI and full functionality.

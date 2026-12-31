@@ -1,0 +1,456 @@
+GLOBAL|Reuters|reuters.com
+GLOBAL|Associated Press|apnews.com
+GLOBAL|BBC News|bbc.com
+GLOBAL|BBC UK|bbc.co.uk
+GLOBAL|Al Jazeera|aljazeera.com
+GLOBAL|The Guardian|theguardian.com
+GLOBAL|CNN|cnn.com
+GLOBAL|France 24|france24.com
+GLOBAL|Deutsche Welle|dw.com
+GLOBAL|Euronews|euronews.com
+GLOBAL|Financial Times|ft.com
+GLOBAL|The Economist|economist.com
+GLOBAL|Bloomberg|bloomberg.com
+GLOBAL|The Independent|independent.co.uk
+GLOBAL|The Telegraph|telegraph.co.uk
+GLOBAL|Sky News|news.sky.com
+GLOBAL|The Times|thetimes.com
+GLOBAL|The Spectator|spectator.co.uk
+GLOBAL|The Conversation|theconversation.com
+GLOBAL|The Christian Science Monitor|csmonitor.com
+GLOBAL|Foreign Policy|foreignpolicy.com
+GLOBAL|Foreign Affairs|foreignaffairs.com
+GLOBAL|The Diplomat|thediplomat.com
+GLOBAL|OpenDemocracy|opendemocracy.net
+GLOBAL|The New Humanitarian|thenewhumanitarian.org
+GLOBAL|UN News|news.un.org
+GLOBAL|World Economic Forum|weforum.org
+GLOBAL|UNESCO|unesco.org
+GLOBAL|World Bank|worldbank.org
+GLOBAL|IMF|imf.org
+GLOBAL|OECD|oecd.org
+US|New York Times|nytimes.com
+US|Washington Post|washingtonpost.com
+US|Wall Street Journal|wsj.com
+US|USA Today|usatoday.com
+US|Fox News|foxnews.com
+US|Fox Business|foxbusiness.com
+US|NBC News|nbcnews.com
+US|ABC News|abcnews.com
+US|CBS News|cbsnews.com
+US|NPR|npr.org
+US|PBS NewsHour|pbs.org
+US|Politico|politico.com
+US|The Hill|thehill.com
+US|Axios|axios.com
+US|New York Post|nypost.com
+US|Washington Examiner|washingtonexaminer.com
+US|Washington Times|washingtontimes.com
+US|National Review|nationalreview.com
+US|Daily Wire|dailywire.com
+US|Breitbart|breitbart.com
+US|Reason|reason.com
+US|HuffPost|huffpost.com
+US|Vox|vox.com
+US|Slate|slate.com
+US|The Atlantic|theatlantic.com
+US|The New Yorker|newyorker.com
+US|Mother Jones|motherjones.com
+US|The Nation|thenation.com
+US|ProPublica|propublica.org
+US|The Intercept|theintercept.com
+US|Newsweek|newsweek.com
+US|Time|time.com
+US|Forbes|forbes.com
+US|Fortune|fortune.com
+US|CNBC|cnbc.com
+US|MarketWatch|marketwatch.com
+US|Business Insider|businessinsider.com
+US|Yahoo Finance|finance.yahoo.com
+US|Barron's|barrons.com
+US|TheStreet|thestreet.com
+US|Los Angeles Times|latimes.com
+US|Chicago Tribune|chicagotribune.com
+US|Boston Globe|bostonglobe.com
+US|Miami Herald|miamiherald.com
+US|Seattle Times|seattletimes.com
+US|San Francisco Chronicle|sfchronicle.com
+US|Dallas Morning News|dallasnews.com
+US|Houston Chronicle|houstonchronicle.com
+US|Philadelphia Inquirer|inquirer.com
+US|Denver Post|denverpost.com
+US|Atlanta Journal-Constitution|ajc.com
+US|Minnesota Star Tribune|startribune.com
+US|Detroit Free Press|freep.com
+US|Tampa Bay Times|tampabay.com
+US|Baltimore Sun|baltimoresun.com
+US|Oregonian|oregonlive.com
+US|Sacramento Bee|sacbee.com
+US|San Diego Union-Tribune|sandiegouniontribune.com
+US|Cleveland Plain Dealer|cleveland.com
+US|Arizona Republic|azcentral.com
+US|Las Vegas Review-Journal|reviewjournal.com
+US|Kansas City Star|kansascity.com
+US|St Louis Post-Dispatch|stltoday.com
+US|The Tennessean|tennessean.com
+US|Pittsburgh Post-Gazette|post-gazette.com
+US|Buffalo News|buffalonews.com
+US|Milwaukee Journal Sentinel|jsonline.com
+US|Charlotte Observer|charlotteobserver.com
+US|Newsday|newsday.com
+US|Des Moines Register|desmoinesregister.com
+US|Salt Lake Tribune|sltrib.com
+US|Idaho Statesman|idahostatesman.com
+US|Texas Tribune|texastribune.org
+US|Florida Phoenix|floridaphoenix.com
+US|CalMatters|calmatters.org
+US|Gothamist|gothamist.com
+US|Patch|patch.com
+US|The Marshall Project|themarshallproject.org
+US|Christian Broadcasting Network|cbn.com
+US|The American Conservative|theamericanconservative.com
+US|The Federalist|thefederalist.com
+US|The Dispatch|thedispatch.com
+US|The Bulwark|thebulwark.com
+US|Rolling Stone|rollingstone.com
+US|The Daily Beast|thedailybeast.com
+US|The American Prospect|prospect.org
+US|Democracy Now!|democracynow.org
+CA|CBC News|cbc.ca
+CA|CTV News|ctvnews.ca
+CA|Global News|globalnews.ca
+CA|The Globe and Mail|theglobeandmail.com
+CA|National Post|nationalpost.com
+CA|Toronto Star|thestar.com
+CA|Toronto Sun|torontosun.com
+CA|Ottawa Citizen|ottawacitizen.com
+CA|Vancouver Sun|vancouversun.com
+CA|Montreal Gazette|montrealgazette.com
+CA|Winnipeg Free Press|winnipegfreepress.com
+CA|The Tyee|thetyee.ca
+CA|The Narwhal|thenarwhal.ca
+UK|Daily Mail|dailymail.co.uk
+UK|Daily Mirror|mirror.co.uk
+UK|The Sun|thesun.co.uk
+UK|Evening Standard|standard.co.uk
+UK|Daily Express|express.co.uk
+UK|Metro|metro.co.uk
+UK|i Paper|inews.co.uk
+UK|ITV News|itv.com
+UK|Channel 4 News|channel4.com
+UK|GB News|gbnews.com
+UK|The Scotsman|scotsman.com
+UK|The Herald|heraldscotland.com
+UK|Belfast Telegraph|belfasttelegraph.co.uk
+UK|WalesOnline|walesonline.co.uk
+UK|PoliticsHome|politicshome.com
+UK|City AM|cityam.com
+UK|The New Statesman|newstatesman.com
+EU|Irish Times|irishtimes.com
+EU|Irish Independent|independent.ie
+EU|RTÉ|rte.ie
+EU|The Journal|thejournal.ie
+EU|Le Monde|lemonde.fr
+EU|Le Figaro|lefigaro.fr
+EU|Libération|liberation.fr
+EU|RFI|rfi.fr
+EU|Der Spiegel|spiegel.de
+EU|Die Zeit|zeit.de
+EU|Frankfurter Allgemeine|faz.net
+EU|Süddeutsche Zeitung|sueddeutsche.de
+EU|Politico Europe|politico.eu
+EU|The Local|thelocal.com
+EU|EUobserver|euobserver.com
+EU|Euractiv|euractiv.com
+EU|Brussels Times|brusselstimes.com
+EU|El País|elpais.com
+EU|El Mundo|elmundo.es
+EU|La Vanguardia|lavanguardia.com
+EU|Público|publico.pt
+EU|Portugal News|theportugalnews.com
+EU|Corriere della Sera|corriere.it
+EU|La Repubblica|repubblica.it
+EU|ANSA|ansa.it
+EU|The Local Italy|thelocal.it
+EU|Kathimerini|ekathimerini.com
+EU|Greek Reporter|greekreporter.com
+EU|Cyprus Mail|cyprus-mail.com
+EU|Dutch News|dutchnews.nl
+EU|NL Times|nltimes.nl
+EU|Swissinfo|swissinfo.ch
+EU|Neue Zürcher Zeitung|nzz.ch
+EU|The Copenhagen Post|cphpost.dk
+EU|The Local Sweden|thelocal.se
+EU|Helsinki Times|helsinkitimes.fi
+EU|Yle News|yle.fi
+EU|The Barents Observer|thebarentsobserver.com
+EU|The Kyiv Independent|kyivindependent.com
+EU|Ukrinform|ukrinform.net
+EU|Balkan Insight|balkaninsight.com
+EU|Radio Free Europe|rferl.org
+EU|Notes from Poland|notesfrompoland.com
+EU|Prague Morning|praguemorning.cz
+EU|Prague Radio|english.radio.cz
+EU|Hungary Today|hungarytoday.hu
+EU|Romania Insider|romania-insider.com
+EU|ERR News|news.err.ee
+EU|LRT|lrt.lt
+IN|The Hindu|thehindu.com
+IN|Indian Express|indianexpress.com
+IN|Times of India|timesofindia.indiatimes.com
+IN|Hindustan Times|hindustantimes.com
+IN|NDTV|ndtv.com
+IN|India Today|indiatoday.in
+IN|News18|news18.com
+IN|The Economic Times|economictimes.indiatimes.com
+IN|Business Standard|business-standard.com
+IN|Mint|livemint.com
+IN|Financial Express|financialexpress.com
+IN|Moneycontrol|moneycontrol.com
+IN|CNBCTV18|cnbctv18.com
+IN|The Print|theprint.in
+IN|Scroll|scroll.in
+IN|The Wire|thewire.in
+IN|The Quint|thequint.com
+IN|Firstpost|firstpost.com
+IN|WION|wionews.com
+IN|Deccan Herald|deccanherald.com
+IN|Deccan Chronicle|deccanchronicle.com
+IN|The New Indian Express|newindianexpress.com
+IN|The Tribune|tribuneindia.com
+IN|The Statesman|thestatesman.com
+IN|The Telegraph India|telegraphindia.com
+IN|The Pioneer|dailypioneer.com
+IN|Outlook India|outlookindia.com
+IN|Free Press Journal|freepressjournal.in
+IN|Mid-Day|mid-day.com
+IN|Mumbai Mirror|mumbaimirror.indiatimes.com
+IN|The News Minute|thenewsminute.com
+IN|Swarajya|swarajyamag.com
+IN|OpIndia|opindia.com
+IN|The Better India|thebetterindia.com
+IN|Down To Earth|downtoearth.org.in
+IN|Newslaundry|newslaundry.com
+IN|Alt News|altnews.in
+IN|NewsClick|newsclick.in
+IN|The Kashmir Monitor|thekashmirmonitor.net
+IN|Greater Kashmir|greaterkashmir.com
+IN|Kashmir Observer|kashmirobserver.net
+IN|EastMojo|eastmojo.com
+IN|The Sentinel Assam|sentinelassam.com
+IN|Northeast Now|nenow.in
+IN|Orissa Post|orissapost.com
+IN|Union government PIB|pib.gov.in
+SG|Channel NewsAsia|channelnewsasia.com
+SG|The Straits Times|straitstimes.com
+SG|The Business Times|businesstimes.com.sg
+SG|Mothership|mothership.sg
+SG|The Independent Singapore|theindependent.sg
+SG|The Online Citizen|theonlinecitizen.com
+SG|Rice Media|ricemedia.co
+ASIA|South China Morning Post|scmp.com
+ASIA|Hong Kong Free Press|hongkongfp.com
+ASIA|Nikkei Asia|asia.nikkei.com
+ASIA|The Japan Times|japantimes.co.jp
+ASIA|Asahi Shimbun|asahi.com
+ASIA|Mainichi|mainichi.jp
+ASIA|NHK World|www3.nhk.or.jp
+ASIA|Kyodo News|english.kyodonews.net
+ASIA|Korea Herald|koreaherald.com
+ASIA|Korea Times|koreatimes.co.kr
+ASIA|Yonhap|en.yna.co.kr
+ASIA|Hankyoreh|hani.co.kr
+ASIA|Taipei Times|taipeitimes.com
+ASIA|Taiwan News|taiwannews.com.tw
+ASIA|Central News Agency Taiwan|focustaiwan.tw
+ASIA|China Daily|chinadaily.com.cn
+ASIA|CGTN|cgtn.com
+ASIA|Xinhua|english.news.cn
+ASIA|Global Times|globaltimes.cn
+ASIA|The Star Malaysia|thestar.com.my
+ASIA|Malay Mail|malaymail.com
+ASIA|Free Malaysia Today|freemalaysiatoday.com
+ASIA|Malaysiakini|malaysiakini.com
+ASIA|Bernama|bernama.com
+ASIA|Bangkok Post|bangkokpost.com
+ASIA|The Nation Thailand|nationthailand.com
+ASIA|Thai PBS World|thaipbsworld.com
+ASIA|Jakarta Post|thejakartapost.com
+ASIA|Tempo|en.tempo.co
+ASIA|Antara|en.antaranews.com
+ASIA|Philippine Daily Inquirer|inquirer.net
+ASIA|Rappler|rappler.com
+ASIA|GMA News|gmanetwork.com
+ASIA|ABS-CBN News|abs-cbn.com
+ASIA|VnExpress International|e.vnexpress.net
+ASIA|Vietnam News|vietnamnews.vn
+ASIA|The Irrawaddy|irrawaddy.com
+ASIA|Myanmar Now|myanmar-now.org
+ASIA|Dawn|dawn.com
+ASIA|The Express Tribune|tribune.com.pk
+ASIA|The News International|thenews.com.pk
+ASIA|Geo News|geo.tv
+ASIA|The Daily Star|thedailystar.net
+ASIA|Dhaka Tribune|dhakatribune.com
+ASIA|Prothom Alo English|en.prothomalo.com
+ASIA|Kathmandu Post|kathmandupost.com
+ASIA|The Himalayan Times|thehimalayantimes.com
+ASIA|Daily Mirror Sri Lanka|dailymirror.lk
+ASIA|Daily FT|ft.lk
+ASIA|EconomyNext|economynext.com
+ASIA|The Astana Times|astanatimes.com
+ASIA|The Times of Central Asia|timesca.com
+ME|Arab News|arabnews.com
+ME|The National|thenationalnews.com
+ME|Gulf News|gulfnews.com
+ME|Khaleej Times|khaleejtimes.com
+ME|Middle East Eye|middleeasteye.net
+ME|Al-Monitor|al-monitor.com
+ME|Middle East Monitor|middleeastmonitor.com
+ME|Al Arabiya|alarabiya.net
+ME|The Jerusalem Post|jpost.com
+ME|Times of Israel|timesofisrael.com
+ME|Haaretz|haaretz.com
+ME|Daily Sabah|dailysabah.com
+ME|Hürriyet Daily News|hurriyetdailynews.com
+ME|Anadolu Agency|aa.com.tr
+ME|TRT World|trtworld.com
+ME|Egypt Independent|egyptindependent.com
+ME|Ahram Online|english.ahram.org.eg
+ME|The Jordan Times|jordantimes.com
+ME|L'Orient Today|today.lorientlejour.com
+ME|Rudaw|rudaw.net
+ME|Iran International|iranintl.com
+AFRICA|Daily Maverick|dailymaverick.co.za
+AFRICA|News24|news24.com
+AFRICA|Mail & Guardian|mg.co.za
+AFRICA|Business Day|businesslive.co.za
+AFRICA|IOL|iol.co.za
+AFRICA|The EastAfrican|theeastafrican.co.ke
+AFRICA|Daily Nation|nation.africa
+AFRICA|The Standard Kenya|standardmedia.co.ke
+AFRICA|The Star Kenya|the-star.co.ke
+AFRICA|The Citizen Tanzania|thecitizen.co.tz
+AFRICA|Daily Monitor Uganda|monitor.co.ug
+AFRICA|The New Times Rwanda|newtimes.co.rw
+AFRICA|Premium Times Nigeria|premiumtimesng.com
+AFRICA|Punch|punchng.com
+AFRICA|Vanguard|vanguardngr.com
+AFRICA|The Guardian Nigeria|guardian.ng
+AFRICA|GhanaWeb|ghanaweb.com
+AFRICA|MyJoyOnline|myjoyonline.com
+AFRICA|Africanews|africanews.com
+AFRICA|AllAfrica|allafrica.com
+AFRICA|The Africa Report|theafricareport.com
+AFRICA|The Namibian|namibian.com.na
+AFRICA|The Botswana Gazette|thegazette.news
+AFRICA|ZimLive|zimlive.com
+AFRICA|Addis Standard|addisstandard.com
+AFRICA|Morocco World News|moroccoworldnews.com
+AFRICA|Tunisia Live|tunisia-live.net
+LATAM|Buenos Aires Herald|buenosairesherald.com
+LATAM|La Nación Argentina|lanacion.com.ar
+LATAM|Clarín|clarin.com
+LATAM|Infobae|infobae.com
+LATAM|Brazil Reports|brazilreports.com
+LATAM|Folha de S.Paulo|folha.uol.com.br
+LATAM|O Globo|oglobo.globo.com
+LATAM|Estadão|estadao.com.br
+LATAM|Agência Brasil|agenciabrasil.ebc.com.br
+LATAM|El Universal Mexico|eluniversal.com.mx
+LATAM|Mexico News Daily|mexiconewsdaily.com
+LATAM|El Financiero|elfinanciero.com.mx
+LATAM|Milenio|milenio.com
+LATAM|El Tiempo Colombia|eltiempo.com
+LATAM|El Espectador|elespectador.com
+LATAM|Colombia Reports|colombiareports.com
+LATAM|La Tercera|latercera.com
+LATAM|El Mercurio|emol.com
+LATAM|Peru Reports|perureports.com
+LATAM|El Comercio Peru|elcomercio.pe
+LATAM|La República Peru|larepublica.pe
+LATAM|Caracas Chronicles|caracaschronicles.com
+LATAM|Jamaica Gleaner|jamaica-gleaner.com
+LATAM|Trinidad Guardian|guardian.co.tt
+AU|ABC Australia|abc.net.au
+AU|SBS News|sbs.com.au
+AU|Sydney Morning Herald|smh.com.au
+AU|The Age|theage.com.au
+AU|The Australian|theaustralian.com.au
+AU|News.com.au|news.com.au
+AU|Australian Financial Review|afr.com
+AU|Brisbane Times|brisbanetimes.com.au
+AU|The West Australian|thewest.com.au
+AU|Canberra Times|canberratimes.com.au
+AU|The New Daily|thenewdaily.com.au
+AU|Crikey|crikey.com.au
+AU|RNZ|rnz.co.nz
+AU|New Zealand Herald|nzherald.co.nz
+AU|Stuff|stuff.co.nz
+AU|Newsroom NZ|newsroom.co.nz
+AU|The Spinoff|thespinoff.co.nz
+TECH|TechCrunch|techcrunch.com
+TECH|The Verge|theverge.com
+TECH|Wired|wired.com
+TECH|Ars Technica|arstechnica.com
+TECH|Engadget|engadget.com
+TECH|ZDNet|zdnet.com
+TECH|Gizmodo|gizmodo.com
+TECH|The Register|theregister.com
+TECH|CNET|cnet.com
+TECH|Tom's Hardware|tomshardware.com
+TECH|Android Authority|androidauthority.com
+TECH|9to5Google|9to5google.com
+TECH|9to5Mac|9to5mac.com
+TECH|MacRumors|macrumors.com
+TECH|BleepingComputer|bleepingcomputer.com
+TECH|KrebsOnSecurity|krebsonsecurity.com
+TECH|MIT Technology Review|technologyreview.com
+TECH|IEEE Spectrum|spectrum.ieee.org
+TECH|VentureBeat|venturebeat.com
+TECH|Tech in Asia|techinasia.com
+TECH|Rest of World|restofworld.org
+TECH|Techmeme|techmeme.com
+TECH|Hacker News|news.ycombinator.com
+SCIENCE|NASA|nasa.gov
+SCIENCE|ESA|esa.int
+SCIENCE|Space.com|space.com
+SCIENCE|SpaceNews|spacenews.com
+SCIENCE|NASASpaceflight|nasaspaceflight.com
+SCIENCE|Universe Today|universetoday.com
+SCIENCE|ScienceDaily|sciencedaily.com
+SCIENCE|Phys.org|phys.org
+SCIENCE|Nature|nature.com
+SCIENCE|Science|science.org
+SCIENCE|Scientific American|scientificamerican.com
+SCIENCE|New Scientist|newscientist.com
+SCIENCE|Quanta Magazine|quantamagazine.org
+SCIENCE|Live Science|livescience.com
+SCIENCE|Popular Science|popsci.com
+SCIENCE|National Geographic|nationalgeographic.com
+SCIENCE|Carbon Brief|carbonbrief.org
+SCIENCE|Inside Climate News|insideclimatenews.org
+SCIENCE|Climate Home News|climatechangenews.com
+SCIENCE|Mongabay|mongabay.com
+SCIENCE|Grist|grist.org
+SCIENCE|Yale Environment 360|e360.yale.edu
+SCIENCE|CleanTechnica|cleantechnica.com
+SPORT|ESPN|espn.com
+SPORT|BBC Sport|sport.bbc.co.uk
+SPORT|Sky Sports|skysports.com
+SPORT|The Athletic|theathletic.com
+SPORT|CBS Sports|cbssports.com
+SPORT|NBC Sports|nbcsports.com
+SPORT|Sports Illustrated|si.com
+SPORT|Bleacher Report|bleacherreport.com
+SPORT|Goal|goal.com
+SPORT|FourFourTwo|fourfourtwo.com
+SPORT|ESPNcricinfo|espncricinfo.com
+SPORT|Cricbuzz|cricbuzz.com
+SPORT|ICC|icc-cricket.com
+SPORT|FIFA|fifa.com
+SPORT|UEFA|uefa.com
+SPORT|Formula 1|formula1.com
+SPORT|Autosport|autosport.com
+SPORT|Olympics|olympics.com
+SPORT|Tennis.com|tennis.com
